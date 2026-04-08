@@ -1,0 +1,28 @@
+---
+title: AI Customer Support Env
+emoji: 🎧
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
+name: ai-customer-support-env
+description: |
+  OpenEnv environment for AI Customer Support tasks.
+  Simulates real-world customer queries with easy, medium, and hard tasks.
+author: Your Name
+version: 1.0
+tags: [openenv, customer-support, rl]
+observation_type: env.models.Observation
+action_type: env.models.Action
+reward_type: float
+max_steps: 5
+tasks:
+  - name: easy
+    description: Respond to simple queries like "order hasn't arrived"
+  - name: medium
+    description: Respond to billing queries like "charged twice"
+  - name: hard
+    description: Respond to refund queries
